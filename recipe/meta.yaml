@@ -3,7 +3,7 @@
 
 package:
   name: r-phylogeneticem
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c408ed438f284ceff29aa4544e92ec15f653d07f82c1c2ac49a07ae39d649b9c
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
